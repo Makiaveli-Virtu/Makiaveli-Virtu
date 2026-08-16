@@ -218,14 +218,20 @@
 <br clear="both"/>
 <br>
 
-<!-- ACHIEVEMENTS & CERTIFICATIONS -->
+<br clear="both"/>
+<br>
+
+<!-- RECENT ACHIEVEMENTS & CERTIFICATIONS -->
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=18&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=600&height=35&lines=RECENT+ACHIEVEMENTS+%26+CERTIFICATIONS" alt="Achievements" />
-  <br><br>
-  <!-- Substitua as URLs das imagens pelos links dos seus badges reais -->
-  <img src="https://img.shields.io/badge/OSCP-Certificado-blue?style=for-the-badge&logo=shield" alt="OSCP"/>
-  <img src="https://img.shields.io/badge/eJPTv2-Certificado-green?style=for-the-badge&logo=shield" alt="eJPTv2"/>
-  <img src="https://img.shields.io/badge/CTF-Winner-gold?style=for-the-badge&logo=ctf" alt="CTF"/>
+  <p align="center" style="max-width: 750px; margin: 0 auto; padding: 0 20px; color: #b0b0b0;">
+    <em>"Spoils of war on the digital battlefield. True Virtù is never merely claimed; it is proven through conquest and the breaking of defenses forged by the sharpest minds."</em>
+  </p>
+  <br>
+  <!-- Replace the badge image URLs with your actual certificate badges -->
+  <img src="https://img.shields.io/badge/OSCP-Proof_of_Conquest-blue?style=for-the-badge&logo=shield" alt="OSCP"/>
+  <img src="https://img.shields.io/badge/eJPTv2-Tactical_Execution-green?style=for-the-badge&logo=shield" alt="eJPTv2"/>
+  <img src="https://img.shields.io/badge/CTF-Campaign_Victor-gold?style=for-the-badge&logo=ctf" alt="CTF"/>
 </div>
 
 <br><br>
@@ -237,24 +243,23 @@
   </p>
   
   <p align="left">
-    <strong><span style="color: #F5E4B8;">[CVE-202X-XXXX Writeup]</span></strong><br>
-    Análise tática e técnica sobre a exploração de vulnerabilidades em serviços de rede. <a href="#">[Ler mais]</a>
+    <strong><span style="color: #F5E4B8;">[Moriarty OSINT Framework]</span></strong><br>
+    <em>A wise prince builds his own network of spies.</em> Tactical documentation of an open-source intelligence framework forged to gather, analyze, and anticipate a target's moves before <em>Fortuna</em> dictates the outcome. <a href="#" style="color: #937CD5;">[Inspect Arsenal]</a>
   </p>
 
   <p align="left">
-    <strong><span style="color: #F5E4B8;">[Análise de Ataques SMB Relay]</span></strong><br>
-    Estudo aprofundado sobre vetores de movimento lateral e mitigação em ambientes Windows. <a href="#">[Ler mais]</a>
+    <strong><span style="color: #F5E4B8;">[CVE-202X-XXXX Writeup: The Fractured Wall]</span></strong><br>
+    <em>To tear down a fortress, one must first know the cracks within its walls.</em> A technical analysis on the systematic exploitation of architectural flaws, turning external negligence into tactical leverage. <a href="#" style="color: #937CD5;">[Read the Treatise]</a>
   </p>
 
   <p align="left">
-    <strong><span style="color: #F5E4B8;">[Moriarty Framework]</span></strong><br>
-    Documentação técnica do framework OSINT focado em automação e inteligência. <a href="#">[Ver repositório]</a>
+    <strong><span style="color: #F5E4B8;">[SMB Relay Attack Analysis]</span></strong><br>
+    <em>The art of moving unseen through the court.</em> An in-depth study on how blind trust in internal Windows protocols can be subverted to secure dominance and lateral movement across hostile territory. <a href="#" style="color: #937CD5;">[Read the Treatise]</a>
   </p>
 </div>
 
 <br clear="both"/>
 <br>
-
 
 <!-- ABOUT ME -->
 <div>
