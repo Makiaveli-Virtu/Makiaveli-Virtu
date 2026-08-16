@@ -1,16 +1,22 @@
 <!-- HEADER PRINCIPAL COM CAVALEIROS EXTERNOS -->
+ <div>
+      <img align="left" src="https://media.giphy.com/media/JsVwpzxugDVOKZ3CjC/giphy.gif" width="85" alt="Left Accent">
+      <img align="right" src="https://media.giphy.com/media/iJnxTed8XHJqeJgPbn/giphy.gif" width="85" alt="Right Accent">  
+    </div>  
+    <br>
+    <br clear="both"/>
 <div>
   <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dXp5Y2pwcGVhbmJzM3p1NmtydWw1cXl3bDY2MXM2ZGpndjNlbDk4YSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/rePZbjyaIiQKulZYOp/giphy.gif" width="100" alt="Knight Left">
   <img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dXp5Y2pwcGVhbmJzM3p1NmtydWw1cXl3bDY2MXM2ZGpndjNlbDk4YSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/rePZbjyaIiQKulZYOp/giphy.gif" width="100" alt="Knight Right">
   
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=1&pause=100000&color=EBE8FA&center=true&vCenter=true&width=650&lines=VIRTÙ+OVER+FORTUNA" alt="THE PRINCIPLES" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=1&pause=100000&color=D4AF37&center=true&vCenter=true&width=650&lines=VIRTÙ+OVER+FORTUNA" alt="VIRTÙ OVER FORTUNA" />
   </p>
   
   <div>
     <img align="left" src="https://media.giphy.com/media/QYTyzOMKHWjMzp104R/giphy.gif" width="75" alt="Knight Small Left">
     <img align="right" src="https://media.giphy.com/media/QYTyzOMKHWjMzp104R/giphy.gif" width="75" alt="Knight Small Right">
-      <h2 align="center" style="color: #937CD5; margin-top: 15px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <h2 align="center" style="color: #937CD5; margin-top: 15px;"> <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=16&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=300&height=28&lines=Niccolò+Machiavelli" alt="Machiavelli" />
 <div>
   <img align="left" src="https://media.giphy.com/media/DIP71VXzIOJRyb6iTn/giphy.gif" width="85" alt="Left Accent">
   <img align="right" src="https://media.giphy.com/media/DIP71VXzIOJRyb6iTn/giphy.gif" width="85" alt="Right Accent">
@@ -19,33 +25,6 @@
 
   </div>
 </div>
-
-<br clear="both"/>
-
-
-
-
-
-
-<div>
-  <img align="left" src="https://media.giphy.com/media/Uqw3VJ03GxKFGF9MZx/giphy.gif" width="150" alt="Knight Left">
-  <img align="right" src="https://media.giphy.com/media/Uqw3VJ03GxKFGF9MZx/giphy.gif" width="150" alt="Knight Right">
-  
-  <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=1&pause=100000&color=D4AF37&center=true&vCenter=true&width=650&lines=VIRTÙ+OVER+FORTUNA" alt="VIRTÙ OVER FORTUNA" />
-  </p>
-  
-  <div>
-    <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Left">
-    <img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Right">
-    <h2 align="center" style="margin-top: 10px; padding-bottom: 8px;">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=16&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=300&height=28&lines=Niccolò+Machiavelli" alt="Machiavelli" />
-    </h2>
-  </div>
-</div>
-
-<br clear="both"/>
-
 <p align="center">
   <a href="https://github.com/Makiaveli-Virtu">
     <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=400&size=16&duration=3000&pause=1000&color=F7E4E4&center=true&vCenter=true&width=650&lines=Vita+ad+hoc+redigitur%2C+nihil+scire+et+tamen+agere...;Backend+Developer+%26+Security+Enthusiast;Transforming+raw+data+into+technical+dominance." alt="Typing SVG" />
@@ -54,6 +33,7 @@
 
 <br clear="both"/>
 
+
 <!-- ARSENAL TÉCNICO FLANQUEADO COM GIFS -->
 <div align="center">
 
@@ -61,7 +41,7 @@
   <thead>
     <tr>
       <th align="center" width="33%">
-        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NTdjaG92bTR0dWN3emVrYjZkcXVpY3hocDQ1OTN3N2N3M3p0bjdpcSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/qrmrmhOMQYIwM/giphy.gif" width="55" style="vertical-align: middle;"><br>
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDF3MGppcHhiejl3NjdwZ3JpaTM3Z2RmdWpwbmNtMng2dnp6YWU5dSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/gzROsII7swwrm/giphy.gif" width="55" style="vertical-align: middle;"><br>
         &nbsp;<strong>CORE ARCHITECTURE</strong>
       </th>
       <th align="center" width="33%">
@@ -106,53 +86,100 @@
 </table>
 
 </div>
+ <div>
+      <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3azlpdGZhcHQ2anVlNzg5c2sxczJ6Nmo4MjRjcDI3b2YxbjZ4cWZxYiZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/MDsVZXvD535MCacuiV/giphy.gif" width="85" alt="Left Accent">
+      <img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3azlpdGZhcHQ2anVlNzg5c2sxczJ6Nmo4MjRjcDI3b2YxbjZ4cWZxYiZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/MDsVZXvD535MCacuiV/giphy.gif" width="85" alt="Right Accent">  
+    </div>  
+    <br>
+
 <br clear="both"/>
 
 
 <!-- THE PRINCIPLE -->
+
+
+
 <div>
-  <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dXp5Y2pwcGVhbmJzM3p1NmtydWw1cXl3bDY2MXM2ZGpndjNlbDk4YSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/rePZbjyaIiQKulZYOp/giphy.gif" width="100" alt="Knight Left">
-  <img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dXp5Y2pwcGVhbmJzM3p1NmtydWw1cXl3bDY2MXM2ZGpndjNlbDk4YSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/rePZbjyaIiQKulZYOp/giphy.gif" width="100" alt="Knight Right">
+
+  <img align="left" src="https://media.giphy.com/media/Uqw3VJ03GxKFGF9MZx/giphy.gif" width="150" alt="Knight Left">
+  <img align="right" src="https://media.giphy.com/media/Uqw3VJ03GxKFGF9MZx/giphy.gif" width="150" alt="Knight Right">
   
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=1&pause=100000&color=EBE8FA&center=true&vCenter=true&width=650&lines=THE+PRINCIPLES" alt="THE PRINCIPLES" />
-  </p>
+   <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=1&pause=100000&color=EBE8FA&center=true&vCenter=true&width=650&lines=THE+PRINCIPLES" alt="THE PRINCIPLES" />
   
   <div>
-    <img align="left" src="https://media.giphy.com/media/QYTyzOMKHWjMzp104R/giphy.gif" width="75" alt="Knight Small Left">
-    <img align="right" src="https://media.giphy.com/media/QYTyzOMKHWjMzp104R/giphy.gif" width="75" alt="Knight Small Right">
-      <h2 align="center" style="color: #937CD5; margin-top: 15px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<div>
-  <img align="left" src="https://media.giphy.com/media/DIP71VXzIOJRyb6iTn/giphy.gif" width="85" alt="Left Accent">
-  <img align="right" src="https://media.giphy.com/media/DIP71VXzIOJRyb6iTn/giphy.gif" width="85" alt="Right Accent">
-</div>
-</h2>
-
+    <img align="left" src="https://media.giphy.com/media/zvNvjV3kn94HEYnJRx/giphy.gif" width="75" alt="Knight Small Left">
+    <img align="right" src="https://media.giphy.com/media/zvNvjV3kn94HEYnJRx/giphy.gif" width="75" alt="Knight Small Right">
+    <h2 align="center" style="margin-top: 10px; padding-bottom: 8px;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   
+   </h2>
   </div>
 </div>
 
 <br clear="both"/>
 
-> *"Onde a virtù é grande, a fortuna pouco pode; onde falta a virtù, a fortuna ostenta todo o seu poder."*  
-> — **Niccolò di Bernardo dei Machiavelli**, *Il Principe*
-
-> *"Every one sees what you appear to be, few really know what you are."*  
-> — **Niccolò Machiavelli**
-
-In the digital realm, **Fortuna** is the chaos—the unknown patch, the zero-day, the legacy codebase.  
-My response is **Virtù**—clean execution, architectural control, offensive automation, and continuous learning.
-
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cTY4aDFod2Fubml5dTZxcjVpeTE1OWhia2c4bDhqbW5zZ2NnaTFvMSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/2wZ3uSm3Ve57KgEsJA/giphy.gif" width="130" alt="Cyber Skull / Accent"/>
+  <a href="https://github.com/Makiaveli-Virtu">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=400&size=10&duration=4000&pause=1000&color=F7E4E4&center=true&vCenter=true&width=850&lines=The+first+method+for+estimating+the+intelligence+of+a+ruler+is+to+look+at+the+men+he+has+around+him.+--+Niccol%C3%B2+Machiavelli;Men+judge+generally+more+by+the+eyes+than+by+the+hands.+--+Machiavelli;Vita+ad+hoc+redigitur%2C+nihil+scire+et+tamen+agere..." alt="Typing SVG" />
+  </a>
 </p>
 
+<br clear="both"/>
 
+<div align="center">
+  <p><em>"The innovator makes enemies of all those who prospered under the old order, and only lukewarm support is forthcoming from those who would prosper under the new."</em><br>
+  <strong>— Niccolò Machiavelli, <em>Il Principe</em></strong></p>
+</div>
 
-<!-- OFFENSIVE CYBERSECURITY & CTF PROFILES -->
+<br>
+
 <div>
-  <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Left">
-  <img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Right">
-  <h2 align="center" style="color: #937CD5; margin-top: 15px;">OFFENSIVE INTEL & CTF</h2>
+   <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Left"> 
+  <img align="right" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Left">
+
+  
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=18&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=600&height=35&lines=The+Hacker+and+the+Prince%3A+Strategy+%26+Dominance" alt="The Hacker and the Prince" />
+</p>
+</div>
+
+<p align="center">
+  <em>Machiavellian philosophy is about pragmatism, cold reading of reality, and control of complex systems. The true hacker operates under these exact rules:</em>
+</p>
+
+<br>
+
+<p align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=14&duration=1&pause=100000&color=D4AF37&vCenter=true&width=280&height=22&lines=The+Fox+(Recon+%26+Architecture)" alt="The Fox" /><br>
+  Recognizes traps, performs reverse engineering, analyzes vulnerabilities, and anticipates chaos (<em>Fortuna</em>) before it breaks the infra.
+</p>
+
+<p align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=14&duration=1&pause=100000&color=D4AF37&vCenter=true&width=300&height=22&lines=The+Lion+(Execution+%26+Resilience)" alt="The Lion" /><br>
+  Imposes order through robust code, low-level mastery (C, Bash, Linux), and surgical responses to system failures.
+</p>
+
+<p align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=14&duration=1&pause=100000&color=D4AF37&vCenter=true&width=260&height=22&lines=Pragmatism+Over+Illusion" alt="Pragmatism Over Illusion" /><br>
+  Systems obey pure logic, not good intentions. The digital operator masters the real infrastructure—never the idealized one.
+</p>
+
+<br clear="both"/>
+<br><br>
+<!-- OFFENSIVE CYBERSECURITY & CTF PROFILES -->
+
+
+<div>
+   <img align="left" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2lwOXc0MHZyaWY0dDlxMHk5ZHJwM2Zzc295djM2dm85b24zZDRudSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/SA6gcxpnPx0iLttjq3/giphy.gif" width="75" alt="Knight Small Left"> 
+  <img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2lwOXc0MHZyaWY0dDlxMHk5ZHJwM2Zzc295djM2dm85b24zZDRudSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/SA6gcxpnPx0iLttjq3/giphy.gif" width="75" alt="Knight Small Left">
+
+  
+<p align="center">
+ <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=18&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=600&height=35&lines=OFFENSIVE+CYBERSECURITY+%26+CTF+PROFILES" alt="Offensive Cybersecurity & CTF Profiles" alt="The Hacker and the Prince" />
+</p>
+<p align="center" style="max-width: 750px; margin: 0 auto; padding: 0 20px;">
+    <em>Offensive security is the ultimate test of tactical execution. Active across major platforms to master reconnaissance, exploitation, and vulnerability assessment. Currently registered and actively preparing for upcoming competitive challenges, including the official Kaspersky CTF.</em>
+  </p>
 </div>
 
 <br clear="both"/>
@@ -169,9 +196,64 @@ My response is **Virtù**—clean execution, architectural control, offensive au
   </a>
 </p>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2lwOXc0MHZyaWY0dDlxMHk5ZHJwM2Zzc295djM2dm85b24zZDRudSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/SA6gcxpnPx0iLttjq3/giphy.gif" width="120" alt="Cyber Skull Accent"/>
+<br>
+
+<div align="center">
+  <p><strong><span style="color: #D4AF37;">Active Operations & Competitive Focus:</span></strong></p>
+</div>
+
+<p align="left">
+  <strong><span style="color: #F5E4B8;">Kaspersky CTF Campaign:</span></strong><br>
+  Registered and preparing tactical approaches for upcoming competitive intelligence and reverse engineering challenges.
 </p>
+
+<p align="left">
+  <strong><span style="color: #F5E4B8;">Continuous Reconnaissance & Labs:</span></strong><br>
+  Consistent simulation of real-world threat vectors, privilege escalation paths, and network intrusion analysis across HackTheBox and TryHackMe environments.
+</p>
+
+
+<br clear="both"/>
+
+<br clear="both"/>
+<br>
+
+<!-- ACHIEVEMENTS & CERTIFICATIONS -->
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=18&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=600&height=35&lines=RECENT+ACHIEVEMENTS+%26+CERTIFICATIONS" alt="Achievements" />
+  <br><br>
+  <!-- Substitua as URLs das imagens pelos links dos seus badges reais -->
+  <img src="https://img.shields.io/badge/OSCP-Certificado-blue?style=for-the-badge&logo=shield" alt="OSCP"/>
+  <img src="https://img.shields.io/badge/eJPTv2-Certificado-green?style=for-the-badge&logo=shield" alt="eJPTv2"/>
+  <img src="https://img.shields.io/badge/CTF-Winner-gold?style=for-the-badge&logo=ctf" alt="CTF"/>
+</div>
+
+<br><br>
+
+<!-- PUBLICATIONS & RESEARCH -->
+<div>
+  <p align="center">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=18&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=600&height=35&lines=PUBLICATIONS+%26+RESEARCH" alt="Publications" />
+  </p>
+  
+  <p align="left">
+    <strong><span style="color: #F5E4B8;">[CVE-202X-XXXX Writeup]</span></strong><br>
+    Análise tática e técnica sobre a exploração de vulnerabilidades em serviços de rede. <a href="#">[Ler mais]</a>
+  </p>
+
+  <p align="left">
+    <strong><span style="color: #F5E4B8;">[Análise de Ataques SMB Relay]</span></strong><br>
+    Estudo aprofundado sobre vetores de movimento lateral e mitigação em ambientes Windows. <a href="#">[Ler mais]</a>
+  </p>
+
+  <p align="left">
+    <strong><span style="color: #F5E4B8;">[Moriarty Framework]</span></strong><br>
+    Documentação técnica do framework OSINT focado em automação e inteligência. <a href="#">[Ver repositório]</a>
+  </p>
+</div>
+
+<br clear="both"/>
+<br>
 
 
 <!-- ABOUT ME -->
@@ -183,4 +265,26 @@ My response is **Virtù**—clean execution, architectural control, offensive au
 
 <br clear="both"/>
 
----
+
+
+
+
+
+<div>
+  <img align="left" src="https://media.giphy.com/media/Uqw3VJ03GxKFGF9MZx/giphy.gif" width="150" alt="Knight Left">
+  <img align="right" src="https://media.giphy.com/media/Uqw3VJ03GxKFGF9MZx/giphy.gif" width="150" alt="Knight Right">
+  
+  <p align="center">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=24&duration=1&pause=100000&color=D4AF37&center=true&vCenter=true&width=650&lines=VIRTÙ+OVER+FORTUNA" alt="VIRTÙ OVER FORTUNA" />
+  </p>
+  
+  <div>
+    <img align="left" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ6ejc0a2h4dTAwanJhaHBrOWlwZXN4d3QwOXI2OGhwd21yczRoOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YSudhPmQquBPNvdJ0y/giphy.gif" width="75" alt="Knight Small Left">
+    <img align="right" src="https://media.giphy.com/media/iIA9dAC8KHH0CzHROa/giphy.gif" width="75" alt="Knight Small Right">
+    <h2 align="center" style="margin-top: 10px; padding-bottom: 8px;">
+      <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel+Decorative&weight=700&size=16&duration=1&pause=100000&color=F5E4B8&center=true&vCenter=true&width=300&height=28&lines=Niccolò+Machiavelli" alt="Machiavelli" />
+    </h2>
+  </div>
+</div>
+
+<br clear="both"/>
